@@ -1,0 +1,44 @@
+body {
+    background-color: #eb6cae; /* Pushti fon */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 60px;
+}
+
+h2 {
+    font-size: 28px;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.box {
+    width: 450px;
+    height: 40px;
+    border: 3px solid black;
+    display: block;
+    margin: 20px auto;
+    padding-left: 10px;
+    font-size: 18px;
+    background: white;
+}
+
+.ok-btn {
+    border: 3px solid black;
+    padding: 8px 20px;
+    font-size: 18px;
+    background-color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.label-row {
+    width: 400px;
+    margin: 25px auto;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.label-row span {
+    text-decoration: underline;
+}
